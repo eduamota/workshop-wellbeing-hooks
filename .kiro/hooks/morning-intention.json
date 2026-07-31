@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "morning-intention",
+      "description": "At session start, prompts the developer to set a single daily focus intention. The agent remembers it and can reference it throughout the session.",
+      "trigger": "SessionStart",
+      "action": {
+        "type": "agent",
+        "prompt": "Welcome back! Before we dive in, let's set a quick intention.\n\nTake 10 seconds and answer: What's the ONE thing that would make today feel successful?\n\nKeep it to a single sentence. I'll hold onto it and gently remind you if we get scattered across too many things today."
+      },
+      "enabled": true
+    }
+  ]
+}

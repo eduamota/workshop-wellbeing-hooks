@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "activity-pattern-tracker",
+      "description": "Monitors tool usage patterns for signs of grinding or tunnel vision. Fires after tool calls and silently tracks — only nudges when an unhealthy pattern is detected.",
+      "trigger": "PostToolUse",
+      "matcher": ".*",
+      "action": {
+        "type": "command",
+        "command": "python3 .kiro/scripts/activity_tracker.py"
+      },
+      "timeout": 5,
+      "enabled": true
+    }
+  ]
+}

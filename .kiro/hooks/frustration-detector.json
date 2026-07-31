@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "frustration-detector",
+      "description": "Detects frustration language in user prompts and gently suggests a micro-reset before the agent responds. Does NOT block the prompt — adds supportive context.",
+      "trigger": "UserPromptSubmit",
+      "action": {
+        "type": "command",
+        "command": "python3 .kiro/scripts/frustration_detect.py"
+      },
+      "timeout": 5,
+      "enabled": true
+    }
+  ]
+}

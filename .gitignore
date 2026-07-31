@@ -1,0 +1,19 @@
+# State files (ephemeral, regenerated at runtime)
+/tmp/kiro_*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

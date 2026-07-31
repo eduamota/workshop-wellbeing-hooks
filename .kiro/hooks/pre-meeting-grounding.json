@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "pre-meeting-grounding",
+      "description": "Manual trigger to run before a meeting. Provides a 2-minute grounding exercise and context switch ritual to arrive focused.",
+      "trigger": "Manual",
+      "action": {
+        "type": "agent",
+        "prompt": "I have a meeting coming up. Help me transition:\n\n1. First, give me a 90-second grounding exercise (box breathing: 4 counts in, 4 hold, 4 out, 4 hold — guide me through 3 cycles).\n2. Then ask me: What's the one outcome I want from this meeting?\n3. Remind me to close unrelated tabs and silence notifications.\n\nKeep it calm and brief — I want to arrive present, not rushed."
+      },
+      "enabled": true
+    }
+  ]
+}

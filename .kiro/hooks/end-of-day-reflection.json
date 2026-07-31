@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "end-of-day-reflection",
+      "description": "Manual trigger for end-of-day wind-down. Summarizes the session, captures tomorrow's priorities, and suggests a shutdown ritual.",
+      "trigger": "Manual",
+      "action": {
+        "type": "agent",
+        "prompt": "It's wind-down time. Help me close out the day:\n\n1. Summarize what we accomplished today in 3-5 bullets.\n2. List any loose threads or unfinished work with a one-line status each.\n3. Suggest my top 2 priorities for tomorrow morning based on what's pending.\n4. Give me a 2-minute shutdown ritual: one gratitude, one thing to let go of, and 3 slow breaths.\n\nKeep it concise — I want to close my laptop feeling clear, not overwhelmed."
+      },
+      "enabled": true
+    }
+  ]
+}

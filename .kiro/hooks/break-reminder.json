@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "break-reminder",
+      "description": "Nudges a micro-reset after 45+ minutes of continuous coding. Fires after each agent turn and checks elapsed time since last break.",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "python3 .kiro/scripts/break_check.py"
+      },
+      "timeout": 10,
+      "enabled": true
+    }
+  ]
+}
